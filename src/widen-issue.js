@@ -1,4 +1,4 @@
 export function roundParcelWeight(kg) {
-  // widen-file
+  // widen-issue
   return Math.round(kg);
 }
