@@ -1,10 +1,10 @@
 reviews:
   review_details: true
-  auto_review:
-    drafts: true
-  pre_merge_checks:
-    issue_assessment:
-      mode: error
-issue_enrichment:
-  auto_enrich:
-    enabled: true
+knowledge_base:
+  automatic_linking_mode: enabled
+  learnings:
+    scope: global
+  issues:
+    scope: global
+  pull_requests:
+    scope: global
